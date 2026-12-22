@@ -1,0 +1,10 @@
+# build outputs
+*.o
+*.d
+*.so
+host_test
+render_svg
+/build/
+/tmp/
+# keep the mod manifest, ignore the built library (attach it to a GitHub release instead)
+mod/vicedrive/vicedrive.so
